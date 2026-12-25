@@ -1,7 +1,9 @@
 # GP Thread Bootstrap Protocol — V1 candidate
 Date: 2026-12-24 JST
-Status: DRAFT / NOT PUBLISHED / NOT ADOPTED
+Status: PERSISTED DRAFT BASELINE — CONDITIONAL ADOPTION CANDIDATE
 Design approval: SET-GP-OPERATION-DESIGN-REVIEW-01 (preparation only).
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
 
 Read-only recovery and routing only. Stable entry candidate: docs/core/GP_THREAD_BOOTSTRAP_PROTOCOL.md. Check actual current version and Git history.
 

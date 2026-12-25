@@ -2,7 +2,10 @@
 
 Status: Active
 Purpose: Lightweight navigation for decision_log.md
-Last Updated: 2026-05-17
+Last Updated: 2026-12-25 (candidate; effective date pending)
+
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
 
 ---
 
@@ -28,6 +31,54 @@ archive is rationale only
 ---
 
 # 2. Index Entries
+
+
+## Governance Integration — conditional effective rules
+
+### GOV-001 | Human Authority Boundary
+tags: authority, approval
+rule: Execution, mutation, commit, push, adoption, freeze and release require explicit scoped Human approval; recovery grants no execution authority.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-002 | Common Rule Applicability
+tags: common_rules, adoption
+rule: Common rules apply only after explicit project adoption of an identified version; existing project rules and STOP/HOLD prevail on conflict.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-003 | Amendment and Version Control
+tags: amendment, version
+rule: Separate incident containment, amendment proposal, approved persistence, review, adoption and role acknowledgment; no automatic restart.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-004 | Bounded Work Packages
+tags: scope, continuity
+rule: After explicit adoption, one approved bounded package may contain multiple work units; retain one objective and completion boundary per unit. No repeated approval within scope.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-005 | Source and Diff Verification
+tags: source, diff
+rule: AI directly retrieves authoritative originals where available; verification diffs are audit evidence only, not partial patch delivery. Verify actual local target identity before replacement.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-006 | Artifact Persistence
+tags: artifact, verification
+rule: Deliver complete files, verify bytes and SHA-256 where measurable, and verify remote commit, blob and changed paths; distinguish persistence from adoption.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-007 | Role Separation
+tags: roles, audit
+rule: Separate preparation, dispatch, receipt, independent review and acceptance; do not invent participation.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-008 | Recovery and Handoff
+tags: bootstrap, recovery
+rule: Use role-first names and current verified routing sources; independently recover authority and restrictions before affected work.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
+
+### GOV-009 | Concise Reporting
+tags: reporting, reuse
+rule: Report findings, gaps, conflicts and required Human action; reuse verified work and avoid redundant transfers or approvals.
+source: docs/core/decision_log.md (effective only upon recorded adoption)
 
 ## Core Authority / Governance
 
@@ -63,7 +114,7 @@ source: docs/core/decision_log.md
 
 ### CORE-007 | Full File Delivery Only
 tags: generation, integrity, full_file
-rule: Diff proposals and partial patches are prohibited; complete files are required.
+rule: Partial patch delivery is prohibited; complete files are required. After formal adoption, AI verification diffs are permitted as audit evidence only.
 source: docs/core/decision_log.md
 
 ### CORE-008 | Existing File Verification Required
@@ -512,3 +563,15 @@ source: docs/core/decision_log.md
 ---
 
 END OF DOCUMENT
+
+
+## Governance conflict resolution — conditional effective text
+
+1. GOV-004: retain one turn/one task as default; only after formal adoption may explicit bounded set approval cover listed units, with stop on anomaly or scope change.
+2. GOV-005: complete-file delivery remains mandatory; AI comparison diffs are audit evidence only, never replacement patches.
+3. GOV-005: direct retrieval may replace Human file supply only after adoption and verified repository, commit, path, blob and actual target identity; otherwise stop affected work.
+4. GOV-001/003/008: recovery is read-only diagnosis and preparation; OPS-010, OPS-014 and OPS-016 remain unchanged. OPS-014 vector self-healing is technically valid but does not itself authorize rebuild, deletion or mutation; stop the affected operation if applicable authority is absent. Pre-run commit requirement grants no commit or execution authority. No automatic restoration or restart.
+5. GOV-002/003: common rules require explicit adoption of identified version and scope in Decision Log; amendments require separate approval, persistence verification and adoption. Existing restrictions prevail.
+6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.

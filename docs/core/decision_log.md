@@ -2,8 +2,11 @@
 
 Status: Active
 Purpose: Authoritative operational decision record
-Last Updated: 2026-05-17
+Last Updated: 2026-12-25 (candidate; effective date pending)
 Consolidation: authority/archive/vector hierarchy applied
+
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
 
 ---
 
@@ -74,6 +77,23 @@ Status: adopted
 
 # 3. Decision Catalog
 
+
+## Governance Integration — conditional effective rules
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
+| ID | Decision | Conditional Binding Rule | Tags |
+|---|---|---|---|
+| GOV-001 | Human Authority Boundary | Execution, mutation, commit, push, adoption, freeze and release require explicit scoped Human approval; recovery grants no execution authority. | authority, approval |
+| GOV-002 | Common Rule Applicability | Common rules apply only after explicit project adoption of an identified version; existing project rules and STOP/HOLD prevail on conflict. | common_rules, adoption |
+| GOV-003 | Amendment and Version Control | Separate incident containment, amendment proposal, approved persistence, review, adoption and role acknowledgment; no automatic restart. | amendment, version |
+| GOV-004 | Bounded Work Packages | After explicit adoption, one approved bounded package may contain multiple work units; retain one objective and completion boundary per unit. No repeated approval within scope. | scope, continuity |
+| GOV-005 | Source and Diff Verification | AI directly retrieves authoritative originals where available; verification diffs are audit evidence only, not partial patch delivery. Verify actual local target identity before replacement. | source, diff |
+| GOV-006 | Artifact Persistence | Deliver complete files, verify bytes and SHA-256 where measurable, and verify remote commit, blob and changed paths; distinguish persistence from adoption. | artifact, verification |
+| GOV-007 | Role Separation | Separate preparation, dispatch, receipt, independent review and acceptance; do not invent participation. | roles, audit |
+| GOV-008 | Recovery and Handoff | Use role-first names and current verified routing sources; independently recover authority and restrictions before affected work. | bootstrap, recovery |
+| GOV-009 | Concise Reporting | Report findings, gaps, conflicts and required Human action; reuse verified work and avoid redundant transfers or approvals. | reporting, reuse |
+
 ## Core Authority / Governance
 
 | ID | Decision | Binding Rule | Tags |
@@ -84,7 +104,7 @@ Status: adopted
 | CORE-004 | Analysis Is Single Source of Truth | analysis/ is runtime truth; UI, vector memory, deploy snapshots, and archive must not override it. | analysis, ssot, architecture |
 | CORE-005 | Docs Are Single Source of Design Intent | docs/ stores design intent; analysis/ remains runtime truth. | docs, design_intent, architecture |
 | CORE-006 | UI Is Display Only | UI reads generated artifacts and displays them; it must not compute, decide, translate, generate fallback meaning, or redefine truth. | ui, display_only, architecture |
-| CORE-007 | Full File Delivery Only | Diff proposals and partial patches are prohibited; complete files are required. | generation, integrity, full_file |
+| CORE-007 | Full File Delivery Only | Partial patch delivery is prohibited; complete files are required. After formal adoption, AI verification diffs are permitted as audit evidence only. | generation, integrity, full_file |
 | CORE-008 | Existing File Verification Required | Existing files must be inspected before generation; do not reconstruct from guesswork. | generation, verification, no_guessing |
 | CORE-009 | Download/ZIP Workflow Required For Long Files | Long Markdown/code artifacts must be delivered as downloadable complete files or ZIP; browser manual copy-paste is prohibited. | markdown, zip, integrity |
 | CORE-010 | Line Count Integrity Must Be Checked | Line counts must be checked before/after file replacement; large reductions require explicit rationale. | line_count, integrity |
@@ -275,3 +295,15 @@ Do not use archive as:
 ---
 
 END OF DOCUMENT
+
+
+## Governance conflict resolution — conditional effective text
+
+1. GOV-004: retain one turn/one task as default; only after formal adoption may explicit bounded set approval cover listed units, with stop on anomaly or scope change.
+2. GOV-005: complete-file delivery remains mandatory; AI comparison diffs are audit evidence only, never replacement patches.
+3. GOV-005: direct retrieval may replace Human file supply only after adoption and verified repository, commit, path, blob and actual target identity; otherwise stop affected work.
+4. GOV-001/003/008: recovery is read-only diagnosis and preparation; OPS-010, OPS-014 and OPS-016 remain unchanged. OPS-014 vector self-healing is technically valid but does not itself authorize rebuild, deletion or mutation; stop the affected operation if applicable authority is absent. Pre-run commit requirement grants no commit or execution authority. No automatic restoration or restart.
+5. GOV-002/003: common rules require explicit adoption of identified version and scope in Decision Log; amendments require separate approval, persistence verification and adoption. Existing restrictions prevail.
+6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
