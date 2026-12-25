@@ -581,3 +581,8 @@ Activation gate: this complete-file candidate grants no authority. It becomes ef
 tags: bootstrap, evidence, adoption
 rule: See Decision Log GOV-010 for conditional GP-only alternative Gate C and prospective re-acceptance.
 source: docs/core/decision_log.md
+
+
+### GOV-010 | Time evidence supplement (candidate)
+rule: See Decision Log GOV-010 time evidence supplement for the one-record prospective exception and future observation requirements; effective only after separate adoption.
+source: docs/core/decision_log.md
