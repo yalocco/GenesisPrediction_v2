@@ -21,3 +21,7 @@ G10 Maintain a concise Research Navigation candidate for current frontier, evide
 
 ## Transition
 Before recorded adoption, the existing Decision Log and UI rules remain binding in full. After recorded adoption of the exact approved package, the conditional governance conflict-resolution clauses in decision_log.md govern only the expressly amended scope of CORE-007 (verification diff versus patch delivery), source acquisition and one-turn operation; full-file delivery, original inspection and THREAD-001 objective/completion boundaries remain mandatory. CORE-008–011, OPS-007–010, OPS-014–016 and OPS-020 remain binding; automation requirements grant no operation authority. All other existing rules remain binding. Any further amendment requires separate approval. Unresolved conflicts block only affected work. Adoption evidence must be retrieved from docs/core/GP_OPERATING_RULES_ADOPTION_RECORD_V1.md and checked against the approved manifest and Git history; absent or inconsistent evidence means no activation.
+
+
+## Transition supplement — candidate
+After explicit adoption only, GOV-010 governs the limited GP exception to recipient direct retrieval and historical activation timestamp handling. Manifest, history and adoption evidence remain mandatory through the specified evidence chain. All technical rules and Human authority remain unchanged.

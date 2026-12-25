@@ -16,3 +16,7 @@ ID/date/origin/recipient; role-first name; objective; actual environment or UNCO
 
 ## Operational continuity
 Apply approved current rules, not copied obsolete versions. Use one recipient-specific fenced plain-text transfer if direct route unavailable. No automatic dispatch, execution, mutation or resumption. Record PREPARED_NOT_SENT until evidence of dispatch.
+
+
+## Gate C alternative — candidate
+After explicit adoption only, apply GOV-010 AC01–AC10 when recipient direct retrieval is unavailable. Record alternative evidence separately; retain direct retrieval limitation. No automatic resumption.

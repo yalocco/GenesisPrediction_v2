@@ -575,3 +575,9 @@ END OF DOCUMENT
 6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
 
 Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
+
+### GOV-010 | GP limited alternative evidence recovery (candidate)
+tags: bootstrap, evidence, adoption
+rule: See Decision Log GOV-010 for conditional GP-only alternative Gate C and prospective re-acceptance.
+source: docs/core/decision_log.md
