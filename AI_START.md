@@ -360,3 +360,7 @@ Human + AI
 6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
 
 Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
+
+## Recovery supplement — candidate
+After explicit adoption only, recipient direct retrieval unavailable: follow Decision Log GOV-010 and Bootstrap Gate C alternative. Origin direct retrieval remains mandatory. No execution authority.
