@@ -5,6 +5,22 @@
 新しい AI / 新しいスレ / 新しい LLM は  
 まずこのファイルを読む。
 
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
+---
+
+## Recovery routing and governance transition
+
+長期復帰時は [Personal Index README](https://github.com/yalocco/ChatGPT_Personal_Index/blob/main/README.md) から現行公開Master Indexを取得し、Git履歴と照合する。GPの現行権威は decision_log.md。以下は採用記録成立までは参照のみ、成立後は記録された範囲で適用する。
+
+- [GP AI Operating Contract](docs/core/GP_AI_OPERATING_CONTRACT.md)
+- [GP Research Navigation](docs/core/GP_RESEARCH_NAVIGATION.md)
+- [GP Thread Bootstrap Protocol](docs/core/GP_THREAD_BOOTSTRAP_PROTOCOL.md)
+- [Common AI Operating Rules](https://github.com/yalocco/ChatGPT_Personal_Index/blob/main/COMMON_AI_OPERATING_RULES.md)
+
+GOV-001〜009の採用には別途Human承認と競合解消が必要。復帰は実行承認ではない。既存の作業規則とSTOP/HOLDを維持する。正式採用後は第7節の明示例外を適用する。
+
 ---
 
 # 1. Project Overview
@@ -219,8 +235,8 @@ GenesisPrediction AI作業ルール
 
 ```
 
-1ターン = 1作業
-差分提案禁止
+1ターン = 1作業（正式採用後は明示承認済みセット工程を例外とする）
+部分パッチ納品禁止（正式採用後はAI検証用差分を証拠として許可）
 完全ファイルのみ
 削除前に分類
 
@@ -332,3 +348,15 @@ Human + AI
 
 # End
 ```
+
+
+## Governance conflict resolution — conditional effective text
+
+1. GOV-004: retain one turn/one task as default; only after formal adoption may explicit bounded set approval cover listed units, with stop on anomaly or scope change.
+2. GOV-005: complete-file delivery remains mandatory; AI comparison diffs are audit evidence only, never replacement patches.
+3. GOV-005: direct retrieval may replace Human file supply only after adoption and verified repository, commit, path, blob and actual target identity; otherwise stop affected work.
+4. GOV-001/003/008: recovery is read-only diagnosis and preparation; OPS-010, OPS-014 and OPS-016 remain unchanged. OPS-014 vector self-healing is technically valid but does not itself authorize rebuild, deletion or mutation; stop the affected operation if applicable authority is absent. Pre-run commit requirement grants no commit or execution authority. No automatic restoration or restart.
+5. GOV-002/003: common rules require explicit adoption of identified version and scope in Decision Log; amendments require separate approval, persistence verification and adoption. Existing restrictions prevail.
+6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
+
+Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
