@@ -328,3 +328,6 @@ For subsequent saves, record the actual persistence observation and remote verif
 
 ## GOV-011 — Project source transition (renewal candidate)
 Upon explicit adoption, permanent Project-source memory management is retired as an authority model. Existing registrations remain temporarily available until dependency clearance and separate removal approval. GitHub remains authority. Project sources are proposed temporary shared staging, subject to bounded trial and recipient verification. Registration is not receipt or ACK. Preserve GOV-010 and all technical rules. Proposed transition gates are specified in docs/core/GP_TEMPORARY_SHARING_DESIGN_V1.md (new draft target; not adopted).
+
+## GOV-012 — Temporary Workspace Lifecycle (candidate, NOT ADOPTED)
+Upon separate valid adoption, apply TWL01–10 in docs/core/GP_TEMPORARY_SHARING_DESIGN_V1.md. Supersede GOV-011 routine separate removal mechanics only for designated staging with current READY and standing scoped Human approval. Legacy migration requires separate batch approval. Preserve GOV-010, exact evidence, Human Authority Boundary and all STOP/HOLD.

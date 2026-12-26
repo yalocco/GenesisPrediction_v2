@@ -30,3 +30,6 @@ The proposed adoption record is docs/core/GP_OPERATIONAL_RENEWAL_ADOPTION_RECORD
 
 ## 8. Review limitations
 This candidate preserves the G01–G10 substance but is not yet an independently verified exact replacement package. Decision Log, Decision Index, AI_START, Bootstrap and UI governance references require coordinated review. Existing CSS technical conflict is outside this proposal. Five recipient dependency reports have been received and integrated; dependency clearance remains incomplete. FX adoption commits and aggregate successor comparison were checked; individual amendment history remains incomplete. No publication or adoption eligibility is asserted.
+
+## 5A. Proposed TWL amendment — NOT ADOPTED
+Upon separate valid adoption of GOV-012 and the exact TWL successor, apply TWL01–10 to designated temporary staging. AI owns preservation and exception reporting; Human routine batch cleanup is limited to current READY scope. Section 5 separate removal approval remains for legacy migration and exceptions outside standing scope. No change to execution or durable asset authority.

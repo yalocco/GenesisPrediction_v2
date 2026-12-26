@@ -579,3 +579,6 @@ source: docs/core/decision_log.md
 
 ### GOV-011 | Project source transition (renewal candidate)
 See decision_log.md GOV-011; no independent authority.
+
+### GOV-012 | Temporary Workspace Lifecycle (candidate, NOT ADOPTED)
+See decision_log.md GOV-012 and GP_TEMPORARY_SHARING_DESIGN_V1.md TWL01–10; no independent authority.
