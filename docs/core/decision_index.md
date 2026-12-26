@@ -1,11 +1,12 @@
 # Decision Index (GenesisPrediction v2)
 
-Status: Active
+Status: REVISION CANDIDATE — NOT ADOPTED. Previously adopted decisions retain their existing status; only proposed changes await adoption. Existing authority and STOP/HOLD remain. Publication, readback, explicit adoption and applicable ACK are separate gates. Preparation approval: SET-GP-OPERATIONAL-RENEWAL-01.
+
 Purpose: Lightweight navigation for decision_log.md
 Last Updated: 2026-12-25 (candidate; effective date pending)
 
 
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
 
 ---
 
@@ -518,9 +519,9 @@ tags: news, copyright, policy
 rule: GenesisPrediction summarizes and links news; it must never reproduce full articles or large source text.
 source: docs/core/decision_log.md
 
-### POLICY-002 | Policy Docs Are Human-Facing; AI Rules Are Compressed
+### POLICY-002 | Formal Rule References and Decision Indexing (renewal candidate)
 tags: policy, decision_log
-rule: Detailed policy docs may exist for humans, but AI-effective rules must be compressed into decision_log and indexed.
+rule: See Decision Log POLICY-002 for adopted rule references and indexing.
 source: docs/core/decision_log.md
 
 ## Thread Governance
@@ -565,17 +566,6 @@ source: docs/core/decision_log.md
 END OF DOCUMENT
 
 
-## Governance conflict resolution — conditional effective text
-
-1. GOV-004: retain one turn/one task as default; only after formal adoption may explicit bounded set approval cover listed units, with stop on anomaly or scope change.
-2. GOV-005: complete-file delivery remains mandatory; AI comparison diffs are audit evidence only, never replacement patches.
-3. GOV-005: direct retrieval may replace Human file supply only after adoption and verified repository, commit, path, blob and actual target identity; otherwise stop affected work.
-4. GOV-001/003/008: recovery is read-only diagnosis and preparation; OPS-010, OPS-014 and OPS-016 remain unchanged. OPS-014 vector self-healing is technically valid but does not itself authorize rebuild, deletion or mutation; stop the affected operation if applicable authority is absent. Pre-run commit requirement grants no commit or execution authority. No automatic restoration or restart.
-5. GOV-002/003: common rules require explicit adoption of identified version and scope in Decision Log; amendments require separate approval, persistence verification and adoption. Existing restrictions prevail.
-6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
-
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
-
 
 ### GOV-010 | GP limited alternative evidence recovery (candidate)
 tags: bootstrap, evidence, adoption
@@ -586,3 +576,6 @@ source: docs/core/decision_log.md
 ### GOV-010 | Time evidence supplement (candidate)
 rule: See Decision Log GOV-010 time evidence supplement for the one-record prospective exception and future observation requirements; effective only after separate adoption.
 source: docs/core/decision_log.md
+
+### GOV-011 | Project source transition (renewal candidate)
+See decision_log.md GOV-011; no independent authority.

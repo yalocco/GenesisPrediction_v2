@@ -1,5 +1,7 @@
 # GenesisPrediction UI Work Rules
 
+Status: DRAFT — NOT ADOPTED. Existing authority and STOP/HOLD remain. Publication, readback, explicit adoption and applicable ACK are separate gates. Preparation approval: SET-GP-OPERATIONAL-RENEWAL-01.
+
 この文書は GenesisPrediction UI 作業の運用ルールを定義する。
 
 目的
@@ -11,7 +13,7 @@
 
 
 
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
 
 ---
 
@@ -243,7 +245,7 @@ UI生成時は以下を必ず守る
 
 生成前ルール
 
-- 対象原本を取得する。正式採用後は正式原本と実変更対象の同一性をAIが検証できる場合に限りHuman提供を省略できる。未確認なら停止する。
+- 対象原本を取得する。現行GOV-005の採用範囲では正式原本と実変更対象の同一性をAIが検証できる場合に限りHuman提供を省略できる。未確認なら停止する。
 - 内容確認後に生成する
 
 出力ルール
@@ -393,18 +395,10 @@ Prediction は基準実装のため原則触らない。
 
 本ルールは md ファイル更新時にも適用する。
 
-## Governance transition — conditional effective text
+## Governance reference — existing GOV-005
 
-GOV-005採用後の原本取得方法案：AIが正式原本を直接取得し、実際の変更対象との同一性を検証できる場合、Humanによるファイル提供を必須としない。取得不能・同一性未確認の場合は停止し、必要な原本をHumanへ依頼する。完全ファイル納品と行数・欠落検証を維持し、検証用差分は部分パッチ納品ではない。採用前は既存規則を維持する。CSS等の技術規則は変更しない。
+現行GOV-005の原本取得方法：AIが正式原本を直接取得し、実際の変更対象との同一性を検証できる場合、Humanによるファイル提供を必須としない。取得不能・同一性未確認の場合は停止し、必要な原本をHumanへ依頼する。完全ファイル納品と行数・欠落検証を維持し、検証用差分は部分パッチ納品ではない。刷新採用までは現行規則を維持する。CSS等の技術規則は変更しない。
 
 
-## Governance conflict resolution — conditional effective text
-
-1. GOV-004: retain one turn/one task as default; only after formal adoption may explicit bounded set approval cover listed units, with stop on anomaly or scope change.
-2. GOV-005: complete-file delivery remains mandatory; AI comparison diffs are audit evidence only, never replacement patches.
-3. GOV-005: direct retrieval may replace Human file supply only after adoption and verified repository, commit, path, blob and actual target identity; otherwise stop affected work.
-4. GOV-001/003/008: recovery is read-only diagnosis and preparation; OPS-010, OPS-014 and OPS-016 remain unchanged. OPS-014 vector self-healing is technically valid but does not itself authorize rebuild, deletion or mutation; stop the affected operation if applicable authority is absent. Pre-run commit requirement grants no commit or execution authority. No automatic restoration or restart.
-5. GOV-002/003: common rules require explicit adoption of identified version and scope in Decision Log; amendments require separate approval, persistence verification and adoption. Existing restrictions prevail.
-6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
-
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+## Governance reference
+Apply Decision Log GOV-001–011 and the adopted GP Operating Contract; no independent authority or waiver.

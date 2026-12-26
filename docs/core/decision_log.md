@@ -1,12 +1,13 @@
 # Decision Log (GenesisPrediction v2)
 
-Status: Active
+Status: REVISION CANDIDATE — NOT ADOPTED. Previously adopted decisions retain their existing status; only proposed changes await adoption. Existing authority and STOP/HOLD remain. Publication, readback, explicit adoption and applicable ACK are separate gates. Preparation approval: SET-GP-OPERATIONAL-RENEWAL-01.
+
 Purpose: Authoritative operational decision record
 Last Updated: 2026-12-25 (candidate; effective date pending)
 Consolidation: authority/archive/vector hierarchy applied
 
 
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
 
 ---
 
@@ -80,14 +81,14 @@ Status: adopted
 
 ## Governance Integration — conditional effective rules
 
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
 
 | ID | Decision | Conditional Binding Rule | Tags |
 |---|---|---|---|
 | GOV-001 | Human Authority Boundary | Execution, mutation, commit, push, adoption, freeze and release require explicit scoped Human approval; recovery grants no execution authority. | authority, approval |
 | GOV-002 | Common Rule Applicability | Common rules apply only after explicit project adoption of an identified version; existing project rules and STOP/HOLD prevail on conflict. | common_rules, adoption |
 | GOV-003 | Amendment and Version Control | Separate incident containment, amendment proposal, approved persistence, review, adoption and role acknowledgment; no automatic restart. | amendment, version |
-| GOV-004 | Bounded Work Packages | After explicit adoption, one approved bounded package may contain multiple work units; retain one objective and completion boundary per unit. No repeated approval within scope. | scope, continuity |
+| GOV-004 | Bounded Work Packages | Bounded Human-approved packages are the default upon renewal adoption; retain one objective and completion boundary per unit. No repeated approval within scope; stop on anomaly or scope change. | scope, continuity |
 | GOV-005 | Source and Diff Verification | AI directly retrieves authoritative originals where available; verification diffs are audit evidence only, not partial patch delivery. Verify actual local target identity before replacement. | source, diff |
 | GOV-006 | Artifact Persistence | Deliver complete files, verify bytes and SHA-256 where measurable, and verify remote commit, blob and changed paths; distinguish persistence from adoption. | artifact, verification |
 | GOV-007 | Role Separation | Separate preparation, dispatch, receipt, independent review and acceptance; do not invent participation. | roles, audit |
@@ -246,7 +247,7 @@ Activation gate: this complete-file candidate grants no authority. It becomes ef
 | ID | Decision | Binding Rule | Tags |
 |---|---|---|---|
 | POLICY-001 | News Content Must Not Be Reproduced In Full | GenesisPrediction summarizes and links news; it must never reproduce full articles or large source text. | news, copyright, policy |
-| POLICY-002 | Policy Docs Are Human-Facing; AI Rules Are Compressed | Detailed policy docs may exist for humans, but AI-effective rules must be compressed into decision_log and indexed. | policy, decision_log |
+| POLICY-002 | Formal Rule References and Decision Indexing (renewal candidate) | Record binding decisions and exact adopted external rule references in decision_log; index them without duplicating normative text. | policy, decision_log |
 
 ---
 
@@ -301,14 +302,14 @@ END OF DOCUMENT
 
 ## Governance conflict resolution — conditional effective text
 
-1. GOV-004: retain one turn/one task as default; only after formal adoption may explicit bounded set approval cover listed units, with stop on anomaly or scope change.
+1. GOV-004: use bounded Human-approved work packages as the default; retain one objective and completion boundary per unit, with stop on anomaly or scope change. No repeated approval within scope. The one-turn/one-task default is retired only upon adoption of this renewal.
 2. GOV-005: complete-file delivery remains mandatory; AI comparison diffs are audit evidence only, never replacement patches.
 3. GOV-005: direct retrieval may replace Human file supply only after adoption and verified repository, commit, path, blob and actual target identity; otherwise stop affected work.
 4. GOV-001/003/008: recovery is read-only diagnosis and preparation; OPS-010, OPS-014 and OPS-016 remain unchanged. OPS-014 vector self-healing is technically valid but does not itself authorize rebuild, deletion or mutation; stop the affected operation if applicable authority is absent. Pre-run commit requirement grants no commit or execution authority. No automatic restoration or restart.
 5. GOV-002/003: common rules require explicit adoption of identified version and scope in Decision Log; amendments require separate approval, persistence verification and adoption. Existing restrictions prevail.
 6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
 
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
 
 
 ## GOV-010 — GP limited alternative evidence recovery (candidate)
@@ -324,3 +325,6 @@ Historical activation timestamp exception candidate: preserve the original adopt
 ## GOV-010 — time evidence supplement (candidate)
 Only after separate explicit adoption, the following narrow exception applies to the already persisted GP_PROSPECTIVE_REACCEPTANCE_EVIDENCE_V1.md (blob c6e85187dee75b1ce9fe8c5e92c3bf81864baf15). Its historical Human save and remote response completion times remain UNMEASURED; the historical activation time remains UNCONFIRMED. No inferred or substituted timestamps. For this record only, AC06 may be satisfied prospectively if the coordinator verifies current HEAD, exact record and adoption blobs, authorized sole-path addition and ancestry, recorded fresh acceptance time/source, independent fixed-original checks and audit consistency, and records a new timed remote readback with explicit observation semantics. The coordinator must record the missing times, evidence limitations and reason for acceptance; this is not a finding that missing timestamps were recovered. Any mismatch or missing other mandatory evidence stops affected work.
 For subsequent saves, record the actual persistence observation and remote verification completion observation separately, with clock source and precision; distinguish actual event times from observation times. Capture observations contemporaneously and preserve them in the next applicable evidence record, without requiring an infinite chain of self-timestamping records. Missing required observations in future operations stop affected acceptance; this one-record exception does not extend to them. AC08–AC10, actual recipient ACK, separate Human work approval, all STOP/HOLD and technical rules remain mandatory. No automatic closure or retroactive authority.
+
+## GOV-011 — Project source transition (renewal candidate)
+Upon explicit adoption, permanent Project-source memory management is retired as an authority model. Existing registrations remain temporarily available until dependency clearance and separate removal approval. GitHub remains authority. Project sources are proposed temporary shared staging, subject to bounded trial and recipient verification. Registration is not receipt or ACK. Preserve GOV-010 and all technical rules. Proposed transition gates are specified in docs/core/GP_TEMPORARY_SHARING_DESIGN_V1.md (new draft target; not adopted).
