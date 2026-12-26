@@ -1,0 +1,190 @@
+{
+  "status": "DRAFT",
+  "P01_P12": [
+    {
+      "id": "P01",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": true,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P02",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P03",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P04",
+      "evidence": "records/H02_RECONSTRUCTED.md; original_uploads/image(20261226-090757).webp; original_uploads/image(20261226-091001).webp",
+      "classification": "RECONSTRUCTED RECORD; ORIGINAL uploaded screenshot",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P05",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P06",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P07",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P08",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P09",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": true,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P10",
+      "evidence": "records/H02_RECONSTRUCTED.md; original_uploads/image(20261226-092836).webp",
+      "classification": "RECONSTRUCTED RECORD; ORIGINAL uploaded screenshot",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": false,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P11",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": true,
+      "formal_storage": "PENDING"
+    },
+    {
+      "id": "P12",
+      "evidence": "records/H02_RECONSTRUCTED.md",
+      "classification": "RECONSTRUCTED RECORD",
+      "missing": "Independent original/official persistence unconfirmed",
+      "coordinator_supplement": true,
+      "formal_storage": "PENDING"
+    }
+  ],
+  "F01_F16": {
+    "F01": "SUPPLEMENTED_NOT_RAW_ORIGINAL",
+    "F02": "SUPPLEMENTED_NOT_RAW_ORIGINAL",
+    "F03": "SUPPLEMENTED_NOT_RAW_ORIGINAL",
+    "F04": "SUPPLEMENTED_NOT_RAW_ORIGINAL",
+    "F05": "SUPPLEMENTED_NOT_RAW_ORIGINAL",
+    "F06": "SUPPLEMENTED_NOT_RAW_ORIGINAL",
+    "F07": "PENDING_COORDINATOR_DUPLICATE_CHECK",
+    "F08": "UNRECOVERED_UNCONFIRMED",
+    "F09": "UNRECOVERED_UNCONFIRMED",
+    "F10": "UNRECOVERED_UNCONFIRMED",
+    "F11": "UNRECOVERED_UNCONFIRMED",
+    "F12": "UNRECOVERED_UNCONFIRMED",
+    "F13": "UNRECOVERED_UNCONFIRMED",
+    "F14": "UNRECOVERED_UNCONFIRMED",
+    "F15": "UNRECOVERED_UNCONFIRMED",
+    "F16": "UNRECOVERED_UNCONFIRMED"
+  },
+  "identities": {
+    "docs/active/GP_HOME_H02_ACCEPTANCE_RECORD_V1.md": {
+      "bytes": 13584,
+      "sha256": "d34a140d00b841d88257d8ac21b87095857946549c39e33ee529c88c20ce4718",
+      "git_blob": "5e2f98f94a40529d21844f198fd3fdc7191d484a"
+    },
+    "docs/active/GP_HOME_H02_COLLECTED_EVIDENCE_V1.zip": {
+      "bytes": 55546,
+      "sha256": "638dee5b078097350f60ce1be0ba740a81f7565c9bbc3b7bf203f9720f5b625c",
+      "git_blob": "268097a3d0287603987e458f588f490f531f7563"
+    },
+    "docs/core/GP_RESEARCH_NAVIGATION.md": {
+      "bytes": 3581,
+      "sha256": "5e51282b04ed23024bf18ebad46daef65e105be13c99f49827a8f4339de5afe7",
+      "git_blob": "eca6423f800f1ada5314fc76a7c7b37a66b1ccff"
+    }
+  },
+  "internal_manifest": {
+    "bytes": 2131,
+    "sha256": "0156b6d0f95a83ed98f04921b9a713c7164902690e53909ee3b8fdb256dbca94",
+    "git_blob": "91d95b9852dee22580ae4dd56edd12b38a78e9c4"
+  },
+  "navigation_before": {
+    "bytes": 1624,
+    "sha256": "40bb77a89a7e6769f5da4a802190c801fd231954dbc125e1d7e0feed11febe57",
+    "git_blob": "f466d3e6ff56dc3e82d97264124b2335e8e93081"
+  },
+  "navigation_after": {
+    "bytes": 3581,
+    "sha256": "5e51282b04ed23024bf18ebad46daef65e105be13c99f49827a8f4339de5afe7",
+    "git_blob": "eca6423f800f1ada5314fc76a7c7b37a66b1ccff"
+  },
+  "supplement": {
+    "source": "GP-HOME-H02-PERSISTENCE-PE04-START-01",
+    "classification": "TRANSFERRED COORDINATOR NOTICE",
+    "byte_identity": "UNCONFIRMED",
+    "incorporated_in": "docs/active/GP_HOME_H02_ACCEPTANCE_RECORD_V1.md",
+    "bytes": 5664,
+    "sha256": "080465766b4f3e5f12de1bcf99710aba5977ca90875531bd197ddba44250f045",
+    "git_blob": "62a3f349533156643976db5c8c0e35eb7554c5d2",
+    "notification_id": "GP-HOME-H02-PERSISTENCE-PE04-START-01",
+    "issuer": "GenesisPrediction 研究統括 01",
+    "date": "2026-12-26 JST",
+    "approval_id": "SET-GP-HOME-H02-PERSISTENCE-01",
+    "acquisition": "Human-transferred complete conversation text, transcribed",
+    "encoding": "UTF-8 LF no BOM; final LF included; fence excluded",
+    "scope": "A appendix; P01/P09/P11/P12 and remote evidence, F01–F06"
+  },
+  "commit": "PENDING",
+  "remote_blob": "PENDING",
+  "save_observation": "PENDING",
+  "readback_observation": "PENDING",
+  "F_definitions": {
+    "F01": "H02正式受入通知",
+    "F02": "HR01〜HR10確定記録",
+    "F03": "再利用条件・承認境界",
+    "F04": "H03開始承認記録",
+    "F05": "GitHub正式原本・HEAD比較",
+    "F06": "遠隔確認観測時刻・取得主体",
+    "F07": "既存保存原本との重複確認",
+    "F08": "Codex完全実行ログ",
+    "F09": "config.toml完全原本",
+    "F10": "CD03読取り試験実行原本",
+    "F11": "CD04-R01拒否試験実行原本",
+    "F12": "承認要求回数実測原本",
+    "F13": "異常・失敗・補正完全原本",
+    "F14": "バックアップ調査完全原本",
+    "F15": "過去の個別証拠取得時刻",
+    "F16": "画像元アップロード独立照合"
+  },
+  "successor_rule": "## COR02 — successor acceptance and H03 gate\nDRAFT/PENDING statements in A, C and D describe historical candidate preparation, not perpetual current status. Current formal status is determined by `docs/active/GP_HOME_H02_PERSISTENCE_ACCEPTANCE_RECORD_V1.md` only when its target identities match A–D. Required: A–D paths and identities, save commit and verified HEAD, Human approval ID, persistence observation and remote verification completion observation, actor, clock source and precision, formal acceptance/adoption decision, residual reservations and H03 restart conditions. Until established, previous effective status and HOLD remain. The successor's own persistence/verification evidence follows GOV-010 time evidence supplement; no self-reference, circular dependency or infinite append. Successor is not created in this package.\nH03-02 requires environment, authority and scope applicability checks; H03-03 onward only after H03-02 succeeds. SET-GP-HOME-ASSET-INVENTORY-01 applies. H02 persistence does not automatically restart H03; coordinator must explicitly release temporary HOLD. H04–H05 HOLD."
+}
