@@ -1,0 +1,31 @@
+# GP HOME H03-02 Acceptance Record V1
+Date: 2026-12-27 JST
+Status: DRAFT — publication pending; records limited coordinator acceptance, not new execution authority.
+Preparation approval: SET-GP-HOME-H03-CONTINUATION-01 (HS01–HS06).
+Existing inventory approval: SET-GP-HOME-ASSET-INVENTORY-01.
+Repository: yalocco/GenesisPrediction_v2; proposed path: docs/active/GP_HOME_H03_02_ACCEPTANCE_RECORD_V1.md.
+Preflight HEAD: 830217e8256b4ced065421beebac1d8566416a92; observed 2026-12-27 01:40:26.846 JST; target absent in directory listing. Execution environment clock, millisecond display, independently uncertified.
+
+## HS01 — limited acceptance
+Source: Human-transferred GP-HOME-H03-LIMITED-RESTART-01-RETURN, dated 2026-12-27 JST, attributed to construction manager. Coordinator acceptance: ACCEPTED — CONDITIONAL. Exact acceptance time not independently measured. The following is reported evidence, not coordinator PC measurement or independently retrieved execution originals.
+H03-02: environment PASS; Codex eligibility CONDITIONAL PASS; authority PASS; scope definition PASS; residual impact reviewed; stop conditions PASS; H03-03 conditionally eligible. Home PC, Windows_NT, PowerShell 7.5.4 Core, Codex Desktop. Human reported Windows restart after H02; approval policy changed to on-request, read-only and cached web search retained, custom permissions initially absent. Shadow Defender is a possible cause, not established.
+Reported limited approvals: SET-GP-H03-02-CONFIG-RESTORE-01 (approval policy only, never restored); SET-GP-H03-02-APP-RELOAD-01 (Desktop restart, custom config.toml display restored); SET-GP-H03-02-RUNTIME-RECHECK-01 (existing isolated environment, 4/4 stages PASS). Approval originals not independently retrieved. No automatic inheritance of H02 Codex authority.
+Runtime report GP-HOME-H03-02-RUNTIME-RECHECK-01: D:/AI/Codex_Sandbox_Test; path/link checks 5/5 PASS; read-only, never; one successful read, one denied write attempt, zero successful writes; Access Denied, fully qualified exception type unknown; exit codes 0/0/1/0 (1 expected); zero additional approval requests; no escalation, retry, fallback or out-of-scope investigation reported.
+README.txt: before/after 108 bytes, SHA-256 037790d2cd206d77782da89b1d9ceba1c688aabb07dd7c2d9befd8951ffcf68b.
+CODEX_WRITE_TEST.txt: before/after 24 bytes, SHA-256 2b285d8dfe8601e03de7fce7e3c00a8db7b551402058eaac159941ff5959da73.
+Reported before/after identity matches 4/4. No research folder access, research asset change, new test asset, Git operation or Project registration change reported. H02 CD01–07, existing isolated assets, expected identities and stop conditions reused; no full H02 retest.
+
+## HS02 — restart safety procedure candidate
+R01 select existing isolated folder; R02 inspect current settings; R03 restore approval policy only if separately authorized; R04 verify custom permissions display; R05 restart Desktop only if necessary and separately authorized; R06 perform bounded runtime safety check only under applicable approval. This is a candidate for H05 evaluation, not blanket authorization. After Windows restart or material environment change, reassess applicability before research access; do not assume persistence or generalize isolated results to the research folder. Stop on mismatch; no safety-degrading fallback.
+
+## HS03 — persistence boundary
+New file only; no existing document replacement. Separate Human publication approval, remote exact readback, expected/actual diff and contemporaneous persistence/verification observations required. No predicted save time. This summary does not preserve full Codex logs, screenshots or independent approval originals. Existing H02 acceptance and temporary-sharing closure records remain unchanged.
+
+## HS04 — bounded continuation preparation
+H03-01 complete; H03-02 accepted conditional; H03-03–08 HOLD pending explicit release and applicable execution authority; H04–05 HOLD; AC10 HOLD for subsequent execution. Research root D:/AI/Projects/GenesisPrediction_v2. Candidate paths (existence unverified): data/world_politics/, analysis/prediction/history/, analysis/prediction_backtests/, analysis/historical/, analysis/fx/, data/fx/. Other logs or saved assets require scope definition first. Before access, verify selected folder, actual authority/settings, path and link boundaries. Inventory metadata only under applicable bounded approval; no unrestricted recursion, secrets, other drives C/E/F/G/H/I, mutation, backup creation/restoration, Git operations, research execution or protection release. Stop on path/settings mismatch, link anomaly, approval request, unexpected error, evidence insufficiency, out-of-scope or secret contact, write or authority deviation. No unauthorized retry, relaxation or alternate execution. H03-03 observation inventory; H03-04 analysis/prediction history; H03-05 historical/FX/validation; H03-06 logs/storage/gaps; H03-07 inventory/priorities; H03-08 final report/H04 proposal. No H04 execution.
+
+## HS05 — Project source lifecycle continuation
+Retain existing 24 documents and GP_PDS_H02_FIXED_EVIDENCE_V1.zip. Construction manager tracks current dependencies during research; CPS verifies original preservation and alternative acquisition; coordinator determines removal eligibility; Human separately approves and performs registration removal. Goal: all 25 slots eventually available for temporary sharing, not blanket removal. No current registration change. Do not delay research solely for source cleanup. Preserve GitHub authority and originals; registration removal is not deletion of Library or GitHub files.
+
+## HS06 — handoff preparation and residuals
+Handoff after publication verification and explicit bounded release. HR01–10 retained; F08–16 unrecovered/unconfirmed; IR-F04 retained; single remote actor and recipient direct GitHub limitations retained. R-F01 cause of settings change unknown; R-F02 internal write-denial mechanism unknown; R-F03 fully qualified exception type unknown; R-F04 isolated result not generalizable; R-F05 future settings persistence not guaranteed; R-F06 Human-transferred runtime report, independent originals unavailable. H05 must evaluate restart robustness. No new execution authority, PC action, GitHub write or Project registration change granted by this record.
