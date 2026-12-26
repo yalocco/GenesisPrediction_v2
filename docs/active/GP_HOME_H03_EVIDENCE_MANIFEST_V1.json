@@ -1,0 +1,67 @@
+{
+  "status": "DRAFT — NOT FORMALLY PERSISTED",
+  "approval": "SET-GP-HOME-H03-PERSISTENCE-01",
+  "input": {
+    "name": "GP_HOME_H03_HP01_EVIDENCE_CANDIDATE_V1(2).zip",
+    "bytes": 11293,
+    "sha256": "ca31a8301b7990d7bd8d95556da6d5aa6f1aa7af3b592696ac4ee0c87725754e",
+    "git_blob": "73d466a64ab2193c1f76bfb1cfad175525754a26"
+  },
+  "artifacts": [
+    {
+      "path": "docs/active/GP_HOME_H03_ACCEPTANCE_RECORD_V1.md",
+      "bytes": 4659,
+      "sha256": "30fe430218da67c543d50d19ac8b9efd1752c01e5899dc6d1b52d2f1a863500a",
+      "git_blob": "9a348c76346a22c8aecd642b7ac31ef4dd57d87c"
+    },
+    {
+      "path": "docs/active/GP_HOME_H03_COLLECTED_EVIDENCE_V1.zip",
+      "bytes": 11293,
+      "sha256": "ca31a8301b7990d7bd8d95556da6d5aa6f1aa7af3b592696ac4ee0c87725754e",
+      "git_blob": "73d466a64ab2193c1f76bfb1cfad175525754a26",
+      "byte_identical_to_input": true
+    }
+  ],
+  "input_members": [
+    {
+      "name": "01_CODEX_TRANSFER_R01.txt",
+      "bytes": 24837,
+      "sha256": "00f0d2844c31bbd44e9fd73f0973caab8e01d07ee405385eb484d22b98ae1bae",
+      "git_blob": "f81f26044d85947888f34578981bcf344b476b7c",
+      "class": "byte-identical uploaded transfer report, not native Codex original"
+    },
+    {
+      "name": "02_CONVERSATION_EVIDENCE_RECONSTRUCTED.md",
+      "bytes": 3679,
+      "sha256": "90665ec2d29e3bc9174727feaa85cd326087e9b1ed97c62f78be5e632d11da32",
+      "git_blob": "24ebc863b05dd3c2e611fcff00e0908f3bdfd5dd",
+      "class": "reconstructed evidence summary"
+    },
+    {
+      "name": "03_MANIFEST.json",
+      "bytes": 1075,
+      "sha256": "b95c66a3c15970ba741e3612aa3497e198f1c8be3020e9f9f1b037e4b0f45315",
+      "git_blob": "6a753adc5e58a6fde7961bcd370849af4621e6a5",
+      "class": "input manifest"
+    }
+  ],
+  "missing": [
+    "Codex native export and raw execution logs",
+    "initial SAFE STOP independent original file",
+    "initial bounded execution Human approval original",
+    "independent approval export and formal GitHub verification",
+    "H03-07/08 separate Codex originals (not established; assistant integrated review instead)",
+    "individual asset hashes and contents"
+  ],
+  "totals": {
+    "files": 1305,
+    "directories": 272,
+    "bytes": 106245982
+  },
+  "limits": [
+    "M01–M08 definitions not independently acquired",
+    "formal GitHub originals not acquired",
+    "no native execution logs",
+    "C identity recorded in external package manifest"
+  ]
+}
