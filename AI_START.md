@@ -1,25 +1,27 @@
 # GenesisPrediction AI Start Guide
 
+Status: DRAFT — NOT ADOPTED. Existing authority and STOP/HOLD remain. Publication, readback, explicit adoption and applicable ACK are separate gates. Preparation approval: SET-GP-OPERATIONAL-RENEWAL-01.
+
 このファイルは **GenesisPrediction を扱う AI の最初の入口**である。
 
 新しい AI / 新しいスレ / 新しい LLM は  
 まずこのファイルを読む。
 
 
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
+
 
 ---
 
 ## Recovery routing and governance transition
 
-長期復帰時は [Personal Index README](https://github.com/yalocco/ChatGPT_Personal_Index/blob/main/README.md) から現行公開Master Indexを取得し、Git履歴と照合する。GPの現行権威は decision_log.md。以下は採用記録成立までは参照のみ、成立後は記録された範囲で適用する。
+長期復帰時は [Personal Index README](https://github.com/yalocco/ChatGPT_Personal_Index/blob/main/README.md) から現行公開Master Indexを取得し、Git履歴と照合する。GPの現行権威は decision_log.md。以下は現行採用記録の範囲で適用する。刷新案は別途採用されるまで効力を持たない。
 
 - [GP AI Operating Contract](docs/core/GP_AI_OPERATING_CONTRACT.md)
 - [GP Research Navigation](docs/core/GP_RESEARCH_NAVIGATION.md)
 - [GP Thread Bootstrap Protocol](docs/core/GP_THREAD_BOOTSTRAP_PROTOCOL.md)
 - [Common AI Operating Rules](https://github.com/yalocco/ChatGPT_Personal_Index/blob/main/COMMON_AI_OPERATING_RULES.md)
 
-GOV-001〜009の採用には別途Human承認と競合解消が必要。復帰は実行承認ではない。既存の作業規則とSTOP/HOLDを維持する。正式採用後は第7節の明示例外を適用する。
+GOV-001〜010の既存採用記録を確認する。復帰は実行承認ではない。既存の作業規則とSTOP/HOLDを維持する。
 
 ---
 
@@ -235,8 +237,8 @@ GenesisPrediction AI作業ルール
 
 ```
 
-1ターン = 1作業（正式採用後は明示承認済みセット工程を例外とする）
-部分パッチ納品禁止（正式採用後はAI検証用差分を証拠として許可）
+明示承認済みの限定工程を基本単位とする（刷新採用後）
+部分パッチ納品禁止（AI検証用差分は証拠）
 完全ファイルのみ
 削除前に分類
 
@@ -350,17 +352,8 @@ Human + AI
 ```
 
 
-## Governance conflict resolution — conditional effective text
+## Governance reference
+Apply Decision Log GOV-001–011 and the adopted GP Operating Contract; no independent authority or waiver.
 
-1. GOV-004: retain one turn/one task as default; only after formal adoption may explicit bounded set approval cover listed units, with stop on anomaly or scope change.
-2. GOV-005: complete-file delivery remains mandatory; AI comparison diffs are audit evidence only, never replacement patches.
-3. GOV-005: direct retrieval may replace Human file supply only after adoption and verified repository, commit, path, blob and actual target identity; otherwise stop affected work.
-4. GOV-001/003/008: recovery is read-only diagnosis and preparation; OPS-010, OPS-014 and OPS-016 remain unchanged. OPS-014 vector self-healing is technically valid but does not itself authorize rebuild, deletion or mutation; stop the affected operation if applicable authority is absent. Pre-run commit requirement grants no commit or execution authority. No automatic restoration or restart.
-5. GOV-002/003: common rules require explicit adoption of identified version and scope in Decision Log; amendments require separate approval, persistence verification and adoption. Existing restrictions prevail.
-6. GOV-007/008: each role records actual receipt, role, approval ID, source version and residual restrictions. Preparation is not dispatch, receipt, independent review or acceptance.
-
-Activation gate: this complete-file candidate grants no authority. It becomes effective only after separate Human approval of the exact package, authorized persistence, remote readback, and explicit adoption record. Until then the previous binding rules and all STOP/HOLD remain in force. Affected roles must verify the adopted version and acknowledge before new affected work.
-
-
-## Recovery supplement — candidate
-After explicit adoption only, recipient direct retrieval unavailable: follow Decision Log GOV-010 and Bootstrap Gate C alternative. Origin direct retrieval remains mandatory. No execution authority.
+## Recovery supplement — existing GOV-010
+Under the existing adopted scope, recipient direct retrieval unavailable: follow Decision Log GOV-010 and Bootstrap Gate C alternative. Origin direct retrieval remains mandatory. No execution authority.
