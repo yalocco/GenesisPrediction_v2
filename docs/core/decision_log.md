@@ -331,3 +331,6 @@ Upon explicit adoption, permanent Project-source memory management is retired as
 
 ## GOV-012 — Temporary Workspace Lifecycle (candidate, NOT ADOPTED)
 Upon separate valid adoption, apply TWL01–10 in docs/core/GP_TEMPORARY_SHARING_DESIGN_V1.md. Supersede GOV-011 routine separate removal mechanics only for designated staging with current READY and standing scoped Human approval. Legacy migration requires separate batch approval. Preserve GOV-010, exact evidence, Human Authority Boundary and all STOP/HOLD.
+
+## GOV-013 — Emergency thread recovery supplement (candidate; NOT ADOPTED)
+Only upon separate Human approval, verified persistence of the exact adoption record and references, and explicit prospective coordinator activation, adopt GP_EMERGENCY_THREAD_RECOVERY_TEMPLATE_V2.md (blob b8b9574970a01ead6e433d7f8fdbb43061982e65; publication commit 68ca4ec95c113ff4fb9952a41492d656e9674c88) solely as a GenesisPrediction emergency recovery supplement. Ordinary Bootstrap V2 and existing adopted rules prevail. No new authority, technical qualification, research restart or protection release. Applicable role ACK is required before operational use. See GP_EMERGENCY_THREAD_RECOVERY_ADOPTION_RECORD_V1.md.
