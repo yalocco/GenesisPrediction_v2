@@ -1,0 +1,24 @@
+{
+  "status": "PROVISIONAL / NOT ADOPTED",
+  "base_commit": "42fdba175a3128dcd77d444a0a46aab7bb3c0cde",
+  "files": [
+    {
+      "path": "docs/active/GP_DP_V2_INTEGRATED_LEDGER_PROVISIONAL_V1_DRAFT.zip",
+      "bytes": 15457,
+      "sha256": "6b1eea8229b2ae28bc6e65bf6ebe82e456bc98bca88d61005e63c3cf631ed668",
+      "git_blob": "55acf33c4fcc8a88794c94bf4d90982da4b48a3f"
+    },
+    {
+      "path": "docs/active/GP_DP_V2_LEDGER_INDEPENDENT_REVIEW_RESULT_V1.md",
+      "bytes": 18870,
+      "sha256": "24fe7ff54fb46f8c06cad888622ba88f04c7d3ad88d7c7ea0c78c1cc0c8a3b7f",
+      "git_blob": "d18e38e04d059c335f55752051343b3e05e85b21"
+    },
+    {
+      "path": "docs/active/GP_DP_V2_LEDGER_IR11_ACCEPTANCE_RECORD_V1.md",
+      "bytes": 3308,
+      "sha256": "bc8698859077e2917cfa1c93bf447b51ff055aa6c6394bd7e09dd04dfb603059",
+      "git_blob": "a98136fd7afd632f13ed8c5095373811220afe05"
+    }
+  ]
+}
