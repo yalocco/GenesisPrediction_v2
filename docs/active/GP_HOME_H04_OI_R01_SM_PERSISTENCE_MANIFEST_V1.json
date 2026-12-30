@@ -1,0 +1,26 @@
+{
+  "status": "PREPARATION ONLY / NOT PERSISTED",
+  "base_head": "376bf3a9e30bbc117dfb7b152dd132d0b65e9f42",
+  "files": {
+    "docs/active/GP_HOME_H04_OI_R01_SAFE_METHOD_DESIGN_REVIEW_DRAFT_V1.zip": {
+      "bytes": 159505,
+      "sha256": "a547fab928bb2fd9ef70fa81e60fd8a74c38cc681416b71eeefe6eac2961acd6",
+      "git_blob": "4dadac0ae4890c1b5d845ad3baec3f7513736c5c"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SM06_REVIEW_RESULT_V1.md": {
+      "bytes": 12619,
+      "sha256": "a9f2b4a040cca8efe62a8bab57cbaa4b3668c8997c08de00bc6d77fb9f614ed6",
+      "git_blob": "8f8fd8aaca7e374207edc4560420d050b59ea656"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SM07_ACCEPTANCE_RECORD_V1.md": {
+      "bytes": 2553,
+      "sha256": "8bfd3dd27cb2d1175c322ee59560927dd8e8c073119298c2d4493ea4b8bb9791",
+      "git_blob": "d2fb7ff9f9b939513f44e8bd50b5e2b221bce890"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SM06_REFERENCE_EVIDENCE_V1.md": {
+      "bytes": 790,
+      "sha256": "0a231ebef5d09e8b2674e08fde85ae97798169b7c22ab8e402d35402ca057a42",
+      "git_blob": "492dd5544399cac8671835f7a24027f9195f0f64"
+    }
+  }
+}
