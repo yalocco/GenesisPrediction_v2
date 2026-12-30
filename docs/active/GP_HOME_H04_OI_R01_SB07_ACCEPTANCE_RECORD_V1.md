@@ -1,0 +1,8 @@
+# SB07 research coordinator acceptance record V1
+Date: 2026-12-30 JST (record date; historical event time not independently measured here).
+Approval: SET-GP-HOME-H04-OI-R01-PRESTART-SAFETY-DESIGN-01
+Decision: ACCEPTED — CONDITIONAL / PRESTART SAFETY INVESTIGATION ONLY.
+SB01–07 complete with reservations; SB06-01/03/05 PASS, 02/04/06 CONDITIONAL PASS; mandatory design corrections 0. Accept SB-F01/02 technical grounds, TB01–04 limited evaluation, TS01–10 residuals, limited gate mapping and SB-R01–05 management register. TB01/02/03 START DENIED; TB04 NOT AUTHORIZED. No proof of impossibility is asserted. Specific safe observation method NOT ESTABLISHED. SM-R02 and OI-R01 remain OPEN.
+Evidence: accompanying unchanged SB design ZIP and Human-transferred SB06 Markdown (including original Markdown fences and reference list). Auditor reported 45/45 manifest, 3/3 CRC, 7/9 official sources retrieved and 7/7 limited matches. MS02/MS05 unavailable; no official full-text preservation or actual environment applicability established. Sender raw authenticity not established. SBP02 independently recalculated local ZIP identity and 45/45 manifest and 3/3 CRC in this preparation; this does not retroactively authenticate earlier unsupported claims. Remote SM15/15 and SA12/12 remain reserved.
+No new rule, gate, observation authority, research execution, protection release or automatic next step. All inherited NC/SM/SA conditions remain applicable. See accompanying residual register.
+Preparation approval: SET-GP-HOME-H04-OI-R01-SB-PERSISTENCE-PREPARATION-01. GitHub persistence requires separate approval. Human receipt pending at package creation.

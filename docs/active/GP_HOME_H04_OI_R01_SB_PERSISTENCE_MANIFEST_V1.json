@@ -1,0 +1,26 @@
+{
+  "status": "PREPARATION ONLY / NOT PERSISTED",
+  "base_head": "cd974417e1499974a9c51037f51a9874d31eb98f",
+  "files": {
+    "docs/active/GP_HOME_H04_OI_R01_PRESTART_SAFETY_DESIGN_REVIEW_DRAFT_V1.zip": {
+      "bytes": 182677,
+      "sha256": "89970527a8931fc19e27dc517631ec747bff26f5c879a0e3b07625bd53f94cc0",
+      "git_blob": "05202264fe29ffea880bbb6b628c5d62c7ee16ff"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SB06_REVIEW_RESULT_V1.md": {
+      "bytes": 18979,
+      "sha256": "6f8dd24a2defbc8905101b67d9317e33db88c030e36ad4bf561c5c294a082ad8",
+      "git_blob": "8f1db40cfe34d58113a73c7a6156fca840bc0de7"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SB07_ACCEPTANCE_RECORD_V1.md": {
+      "bytes": 1663,
+      "sha256": "a5d1705dfb90594c176f6e221a281f92442353f8e94c04f8454cfefc11f48930",
+      "git_blob": "7ecd4e1e70691d7f0f2b3b58c01da4335edb03be"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SB_RESIDUALS_V1.md": {
+      "bytes": 3018,
+      "sha256": "e3400c12a7907af9b17f348c364f5587fc77c223758d67b75b620fa4758679ac",
+      "git_blob": "d7a8fda3eb0f0da3da28ec568f446f3c4013319e"
+    }
+  }
+}
