@@ -1,0 +1,21 @@
+{
+  "status": "PREPARATION ONLY — NOT PERSISTED",
+  "base_head": "9241a63d296c03a38e548e9e7a2cda7e3f6de395",
+  "files": {
+    "docs/active/GP_HOME_H04_OI_R01_SA04_RESULT_V1.md": {
+      "bytes": 12807,
+      "sha256": "984b9750fd9a4df85d5ae4bc281f0e73c85fe6c0f58b3a13cab4be9ef1b0a56c",
+      "git_blob": "bab90a902de38221457937457ab63e1f84dc543a"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SA06_ACCEPTANCE_RECORD_V1.md": {
+      "bytes": 1927,
+      "sha256": "3cc4d6be7d98464ee5e77f6bcf461091ba562d7643f6c5a987eb1aff347816f2",
+      "git_blob": "829f47bf1c739c4b5dcae0d9412418b6642c466b"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_SA_RESIDUALS_V1.md": {
+      "bytes": 2539,
+      "sha256": "fe30355b8076eddf1861ab54ffb4007106e20038f081aea2c615fd288e5b2f5c",
+      "git_blob": "d99be06be629268df1941349f24a524d9a570c7f"
+    }
+  }
+}
