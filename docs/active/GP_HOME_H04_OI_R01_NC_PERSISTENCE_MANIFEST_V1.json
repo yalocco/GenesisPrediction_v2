@@ -1,0 +1,24 @@
+{
+  "status": "PREPARATION ONLY / NOT PERSISTED",
+  "repository": "yalocco/GenesisPrediction_v2",
+  "branch": "main",
+  "baseline_head": "1f001c5a45dae1f33a3729a8fd024be61ed58544",
+  "destination_status": "proposed; collision check pending",
+  "files": {
+    "docs/active/GP_HOME_H04_OI_R01_RESIDUAL_CLOSURE_DESIGN_DRAFT_V1.zip": {
+      "bytes": 146103,
+      "sha256": "a3a261a97f47cb620144c121c9ce4439495c62037acd3f3468ee51cbeca29452",
+      "git_blob": "44214d6a3de801d13be06dade25dafadeb6262fd"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_NC05_REVIEW_RESULT_V1.md": {
+      "bytes": 13107,
+      "sha256": "8a04198b4a5af0be4278a3ea72aeb4e46a790d98d28e7c7a18e9ba1e85bc197f",
+      "git_blob": "34489798537f02b4ee43f35f3ea194c79405f7e7"
+    },
+    "docs/active/GP_HOME_H04_OI_R01_NC06_ACCEPTANCE_RECORD_V1.md": {
+      "bytes": 3645,
+      "sha256": "369ba1fd1be10bf1087ff3673f7dc906923a41b3603837a1b5fc20e89d5757e5",
+      "git_blob": "0c80d3e32d2574de2953fdb42499579cca363600"
+    }
+  }
+}
