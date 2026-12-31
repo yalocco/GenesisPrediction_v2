@@ -23,3 +23,7 @@ Under the existing adopted scope, apply GOV-010 AC01–AC10 when recipient direc
 
 ## Renewal candidate — temporary transport
 Project sources may carry fixed originals only under a separately approved trial. Check actual acquisition, recipient identity and GOV-010 gates; registration is not dispatch or ACK. Permanent memory management as an authority model ends upon explicit adoption; existing registrations remain until dependency clearance and separate removal approval.
+
+
+## HEAC proposed emergency routing pointer — NOT ADOPTED
+Decision Log GOV-014 and GP_HUMAN_ROOT_EMERGENCY_AUTHORITY_CHARTER_V1.md HEAC06/09–11 are a proposed, separate GP-only authority continuity route, not ordinary Gate A/C PASS. Use only following actual prospective enactment and operational eligibility, separate incident approval and exact limited scope. Gate B actual dispatch/receipt, ordinary Bootstrap and existing protections remain. Old ER08 remains stopped; no new authority from this pointer.

@@ -585,3 +585,9 @@ See decision_log.md GOV-012 and GP_TEMPORARY_SHARING_DESIGN_V1.md TWL01–10; no
 
 ### GOV-013 | Emergency thread recovery supplement (candidate; NOT ADOPTED)
 See decision_log.md GOV-013 and GP_EMERGENCY_THREAD_RECOVERY_ADOPTION_RECORD_V1.md; template GP_EMERGENCY_THREAD_RECOVERY_TEMPLATE_V2.md; no independent authority.
+
+
+### GOV-014 | Human-root Emergency Authority Charter (HEAC) V1 candidate; NOT ADOPTED
+tags: emergency, authority_continuity, human_root, evidence
+source: docs/core/decision_log.md GOV-014; docs/core/GP_HUMAN_ROOT_EMERGENCY_AUTHORITY_CHARTER_V1.md
+No independent authority; verify exact adopted version and actual operational eligibility. Old ER08 remains stopped.

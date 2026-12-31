@@ -357,3 +357,7 @@ Apply Decision Log GOV-001–011 and the adopted GP Operating Contract; no indep
 
 ## Recovery supplement — existing GOV-010
 Under the existing adopted scope, recipient direct retrieval unavailable: follow Decision Log GOV-010 and Bootstrap Gate C alternative. Origin direct retrieval remains mandatory. No execution authority.
+
+
+## Proposed HEAC emergency governance reference — NOT ADOPTED
+See Decision Log GOV-014 and [docs/core/GP_HUMAN_ROOT_EMERGENCY_AUTHORITY_CHARTER_V1.md](docs/core/GP_HUMAN_ROOT_EMERGENCY_AUTHORITY_CHARTER_V1.md) only as a proposal until verified separate adoption/effect/operational eligibility. Ordinary routing and Bootstrap remain default; old ER08/AC06 unresolved. No new authority from this pointer.

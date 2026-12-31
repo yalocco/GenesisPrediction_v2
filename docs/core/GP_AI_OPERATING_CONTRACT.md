@@ -33,3 +33,7 @@ This candidate preserves the G01–G10 substance but is not yet an independently
 
 ## 5A. Proposed TWL amendment — NOT ADOPTED
 Upon separate valid adoption of GOV-012 and the exact TWL successor, apply TWL01–10 to designated temporary staging. AI owns preservation and exception reporting; Human routine batch cleanup is limited to current READY scope. Section 5 separate removal approval remains for legacy migration and exceptions outside standing scope. No change to execution or durable asset authority.
+
+
+## 9. HEAC proposed emergency scope pointer — NOT ADOPTED
+See decision_log.md GOV-014 and GP_HUMAN_ROOT_EMERGENCY_AUTHORITY_CHARTER_V1.md HEAC06 only upon verified adoption/effective/operational eligibility. This pointer does not change §4, §6, §7/7A or other existing rules from publication alone. Any limited prospective priority is exclusively as stated in HEAC06 for that charter's own enactment and declared authority-only incident; ordinary coordinator and research acceptance remain otherwise unchanged. No old AC06 closure, technical release or new authority by this pointer.
